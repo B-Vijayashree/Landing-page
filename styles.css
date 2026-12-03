@@ -1,0 +1,150 @@
+body{
+  font-family:'Courier New', Courier, monospace;
+}
+.First, .footer {
+  background-color: #1F2937;
+}
+.logo {
+  font-size: 24px;
+  color: #F9FAF8;
+  padding-top: 8px;
+}
+.main {
+  font-size: 48px;
+  color: #F9FAF8;
+  font-weight: 900;
+}
+li, p {
+  list-style: none;
+  font-size: 18px;
+  color: #E5E7EB;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+button {
+  background-color: #3882F6;
+}
+button {
+  height:30px;
+  width: 90px;
+  border-radius: 10%;
+  border: 1px solid white;
+  color: white;
+}
+.some {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+}
+.Third {
+  background-color: #E5E7EB;
+}
+.quote {
+  font-size: 20px;
+  color: #1F2937;
+  font-weight: 300;
+  font-style: italic;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 50px;
+}
+ul {
+  display: flex;
+  gap: 20px;
+}
+.web {
+  padding: 80px 120px;
+  display: flex;
+  justify-content: space-around;
+}
+.main {
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+.image {
+  width: 500px;
+  background-color: grey;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Second {
+  padding: 50px 20px;
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  align-items: center;
+}
+.container {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  gap: 200px;
+}
+.img {
+  height: 150px;
+  width: 150px;
+  background-color: grey;
+  border-radius: 10%;
+}
+.text {
+  width: 150px;
+}
+.info {
+  display:flex;
+  flex-direction: column;
+}
+.Third {
+  padding: 70px;
+  display:flex;
+  flex-direction: column;
+}
+.quote {
+  width: 900px;
+  align-self: center;
+}
+.author {
+  align-self: flex-end;
+  padding-right: 480px;
+  font-weight: 700;
+}
+.call {
+  font-size: 24px;
+  color:white;
+  font-weight: 700;
+  margin-bottom: 0px;
+}
+.Fourth {
+  padding:50px;
+  display: flex;
+  justify-content: space-around;
+}
+.box2 {
+  background-color: #3882F6;
+  padding: 50px;
+  border-radius: 2%;
+  display:flex;
+  align-items: center;
+  gap: 40px;
+}
+.last {
+  color:#E5E7EB;
+}
+.footer {
+  padding: 25px;
+  display :flex;
+  justify-content: center;
+}
+
